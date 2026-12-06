@@ -1,27 +1,5 @@
-import Image from "next/image";
-
-export default function Home() {
-  return (
-    <main className="coming-soon" aria-labelledby="coming-soon-title">
-      <div className="coming-soon__content">
-        <picture className="coming-soon__logo-wrap">
-          <source media="(max-width: 520px)" srcSet="/vertical-logo.png" />
-          <Image
-            className="coming-soon__logo"
-            src="/horizontal-logo.png"
-            alt="MERA SINDHI SAATHI — मेरा सिंधी साथी"
-            width={1774}
-            height={887}
-            priority
-            sizes="(max-width: 520px) 76vw, (max-width: 900px) 78vw, 710px"
-          />
-        </picture>
-
-        <div className="coming-soon__message">
-          <h1 id="coming-soon-title">Coming Soon</h1>
-          <p lang="hi">जल्द आ रहा है</p>
-        </div>
-      </div>
-    </main>
-  );
-}
+"use client";
+import Link from "next/link";
+import { useLanguage } from "./i18n";
+const steps=[{number:"01",title:"Create a family account",text:"Sign up and manage matrimonial profiles with the knowledge and permission of your family member."},{number:"02",title:"Share your story",text:"Add the details that matter and choose whether your profile stays private or can be discovered by members."},{number:"03",title:"Connect with care",text:"Explore approved community profiles and make introductions with respect and consent."}];
+export default function Home(){const {t}=useLanguage();return <main><section className="hero"><div className="wrap hero-grid"><div><p className="eyebrow">{t("A COMMUNITY THAT FEELS LIKE FAMILY")}</p><h1>{t("Find your person.")}<br/>{t("Keep your roots close.")}</h1><p className="hero-copy">{t("A thoughtful, free matrimonial space for Sindhi individuals and families to meet, share and begin a new chapter.")}</p><div className="hero-actions"><Link href="/register" className="button button-primary">{t("Create a free account")}</Link><Link href="/search" className="button button-outline">{t("Explore profiles")}</Link></div><p className="privacy-note">{t("Your profile stays private until you choose to share it.")}</p></div><aside className="quote-card"><div className="quote-mark">“</div><p>{t("A meaningful connection begins with understanding where we come from.")}</p><div className="quote-rule"/><small>{t("A community-led space for genuine introductions")}</small></aside></div></section><section className="section"><div className="wrap"><div className="section-heading"><p className="eyebrow">{t("SIMPLE. RESPECTFUL. FREE.")}</p><h2>{t("A better way to meet")}</h2><p>{t("Built around the values of trust, family and choice.")}</p></div><div className="steps-grid">{steps.map(step=><article className="step-card" key={step.number}><span>{step.number}</span><h3>{t(step.title)}</h3><p>{t(step.text)}</p></article>)}</div></div></section><section className="community-cta"><div className="wrap cta-row"><div><h2>{t("Your next chapter starts here.")}</h2><p>{t("Join a community built on care and genuine connection.")}</p></div><Link href="/register" className="button button-light">{t("Get started free")}</Link></div></section></main>}

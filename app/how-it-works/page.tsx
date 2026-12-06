@@ -1,0 +1,4 @@
+import {ContentPage} from "../content-pages";
+export default function How(){return <ContentPage title="How it works" lead="A simple path from sharing a profile to making a respectful introduction." sections={[{heading:"1. Create an account",text:"Register with an email address and a strong password. Family members can manage profile information on behalf of someone with their authorization."},{heading:"2. Build a profile",text:"Add personal, education, profession and location details. Select private visibility or request discovery by signed-in members. Submitted profiles require review before appearing in search."},{heading:"3. Discover and connect",text:"Search approved member profiles and review the information shared there. Contact requests and controlled contact sharing are planned; direct contact information is not exposed in search."}]}/>}
+
+

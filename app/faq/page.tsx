@@ -1,0 +1,4 @@
+import {ContentPage} from "../content-pages";
+export default function FAQ(){return <ContentPage title="Frequently asked questions" lead="A few things to know about using the community platform." sections={[{heading:"Is Mera Sindhi Saathi free?",text:"Yes. The platform is designed as a free, non-profit community service."},{heading:"Who can see a profile?",text:"New profiles are private by default. A profile marked for member discovery must still be approved before it appears in search."},{heading:"Does the platform verify members?",text:"Email verification and matrimonial verification are different. A verification process is not yet available in this initial implementation, so no profile is labelled verified."},{heading:"Can my family manage my profile?",text:"The current account can create and manage its own profiles. Fine-grained family invitations and delegated permissions are planned."}]}/>}
+
+

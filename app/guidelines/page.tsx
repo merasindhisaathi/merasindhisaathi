@@ -1,0 +1,4 @@
+import {ContentPage} from "../content-pages";
+export default function Guidelines(){return <ContentPage title="Community guidelines" lead="Help keep this a respectful and safe space for individuals and families." sections={[{heading:"Be truthful",text:"Use accurate information and submit a profile only with the person’s knowledge and authorization."},{heading:"Respect privacy",text:"Do not copy, share or misuse profile information or photographs outside the intended purpose. Respect a person’s choice to decline an introduction."},{heading:"No harassment or fraud",text:"Threats, discriminatory abuse, impersonation, financial solicitation and misleading claims are not acceptable."},{heading:"Raise a concern",text:"A reporting and moderation workflow is not yet available in this initial version. It must be in place before inviting public members."}]}/>}
+
+

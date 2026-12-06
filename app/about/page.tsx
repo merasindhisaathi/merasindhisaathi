@@ -1,0 +1,4 @@
+import {ContentPage} from "../content-pages";
+export default function About(){return <ContentPage title="About us" lead="Mera Sindhi Saathi is a free community matrimonial platform created to help Sindhi individuals and families find meaningful introductions." sections={[{heading:"Our purpose",text:"We bring profile creation, discovery and family-led introductions into one thoughtful space, with privacy and dignity at its centre."},{heading:"Community first",text:"The platform is intended to be free to use. We aim to build trust through clear profile statuses, consent-based sharing and community moderation."},{heading:"A note on verification",text:"A verified badge will be shown only after an authorized review workflow is in place. An account or email check alone is not matrimonial verification."}]}/>}
+
+

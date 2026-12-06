@@ -1,10 +1,12 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
+import { LanguageProvider } from "./i18n";
+import { SiteFooter, SiteHeader } from "./site-chrome";
 
 export const metadata: Metadata = {
-  title: "MERA SINDHI SAATHI | Coming Soon",
+  title: "MERA SINDHI SAATHI | Genuine connections for a lifetime",
   description:
-    "MERA SINDHI SAATHI, मेरा सिंधी साथी. A community-focused matrimonial platform for the Sindhi community. Coming soon.",
+    "MERA SINDHI SAATHI, मेरा सिंधी साथी. A free, community-first matrimonial platform for Sindhi individuals and families.",
   applicationName: "MERA SINDHI SAATHI",
   keywords: [
     "MERA SINDHI SAATHI",
@@ -33,5 +35,6 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  return <html lang="en" className="h-full antialiased"><body>{children}</body></html>;
+  return <html lang="en" className="h-full antialiased"><body><LanguageProvider><SiteHeader />{children}<SiteFooter /></LanguageProvider></body></html>;
 }
+
