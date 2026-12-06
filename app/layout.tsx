@@ -11,9 +11,9 @@ export const metadata: Metadata = {
   keywords: [
     "MERA SINDHI SAATHI",
     "मेरा सिंधी साथी",
-    "Sindhi matrimonial",
     "Sindhi community matrimonial platform",
     "Sindhi marriage",
+    "Sindhi matrimonial",
   ],
   authors: [{ name: "MERA SINDHI SAATHI" }],
   creator: "MERA SINDHI SAATHI",
@@ -37,4 +37,3 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return <html lang="en" className="h-full antialiased"><body><LanguageProvider><SiteHeader />{children}<SiteFooter /></LanguageProvider></body></html>;
 }
-
