@@ -25,3 +25,58 @@ Object.assign(sindhi,{
 'Explore profiles':'پروفائيل ڏسو',
 'Create an account':'اڪائونٽ ٺاهيو'
 });
+
+Object.assign(sindhi,{
+'Main navigation':'مکيه نيويگيشن',
+'Mera Sindhi Saathi home':'ميرا سنڌي ساٿي — گهر',
+'Made for thoughtful introductions':'سوچيل سمجهيل تعارف لاءِ ٺهيل',
+'A thoughtful beginning':'سوچيل شروعات',
+'The Mera Sindhi Saathi logo showing two figures, flowing loops and floral motifs in maroon and gold.':'ميروَن ۽ سونهري رنگن ۾ ٻن شڪلين، وهندڙ ليڪن ۽ گلن جي نمونن وارو ميرا سنڌي ساٿي جو لوگو.',
+'Thoughtful introductions':'سوچيل سمجهيل تعارف',
+'Family guided':'خاندان جي رهنمائيءَ سان',
+'Privacy by choice':'توهان جي پسند جي رازداري',
+'A CLOSER LOOK':'هڪ ويجهو نظر',
+'The meaning behind our logo':'اسان جي لوگو پٺيان خيال',
+'Our mark brings together two figures in ceremonial dress, framed by flowing ribbon-like loops and floral details in maroon and gold. These are the visible elements of the artwork; together they give the identity a celebratory, welcoming character.':'اسان جي نشان ۾ روايتي لباس پاتل ٻه شڪليون آهن، جن جي چوڌاري ميروَن ۽ سونهري رنگن جون وهندڙ ربن جهڙيون ليڪون ۽ گلن جا نقش آهن. اهي تصوير ۾ ڏسڻ ۾ ايندڙ حصا آهن، جيڪي گڏجي سڃاڻپ کي خوشيءَ ڀريو ۽ ڀليڪار ڪندڙ انداز ڏين ٿا.',
+'A visual reflection of the care and heritage at the heart of our community.':'اسان جي برادريءَ جي دل ۾ موجود پنهنجائپ ۽ ورثي جي هڪ تصويري جھلڪ.',
+'A CONSIDERED WAY TO BEGIN':'سوچيل سمجهيل شروعات',
+'Your story, shared on your terms.':'توهان جي ڪهاڻي، توهان جي شرطن تي.',
+'We believe a first introduction should feel clear, respectful and guided by the people involved.':'اسان سمجهون ٿا ته پهريون تعارف صاف، عزت ڀريو ۽ لاڳاپيل ماڻهن جي رهنمائيءَ سان هئڻ گهرجي.',
+'Privacy comes first':'رازداري پهرين',
+'New profiles are private by default. You choose whether to request discovery by members.':'نوان پروفائيل شروعات ۾ خانگي هوندا آهن. ميمبرن جي ڳولا ۾ ڏيکارڻ جي درخواست ڪرڻ توهان جي پسند آهي.',
+'Review before discovery':'ڳولا ۾ اچڻ کان اڳ جائزو',
+'Profiles selected for member discovery are reviewed before they appear in search.':'ميمبرن جي ڳولا لاءِ چونڊيل پروفائيل، ڳولا ۾ ظاهر ٿيڻ کان اڳ ڏٺا ويندا آهن.',
+'Family can be part of it':'خاندان به شامل ٿي سگهي ٿو',
+'Create an account for yourself or help manage a profile with the person’s knowledge and permission.':'پنهنجي لاءِ اڪائونٽ ٺاهيو يا لاڳاپيل ماڻهوءَ جي ڄاڻ ۽ اجازت سان سندس پروفائيل سنڀالڻ ۾ مدد ڪريو.',
+'A NEW CHAPTER, AT YOUR PACE':'نئون باب، توهان جي رفتار سان',
+'Preparing your next step…':'توهان جو ايندڙ قدم تيار ٿي رهيو آهي…',
+'Loading your profiles…':'توهان جا پروفائيل کلي رهيا آهن…'
+});
+
+Object.assign(sindhi,{
+'Forgot password?':'پاسورڊ وسري ويو؟',
+'Enter your account email and we’ll send a reset link if an account exists.':'پنهنجي اڪائونٽ جي اي ميل ڏيو. اڪائونٽ هوندو ته ري سيٽ لنڪ موڪلينداسين.',
+'Choose a new password':'نئون پاسورڊ چونڊيو',
+'New password':'نئون پاسورڊ',
+'Reset links expire after 30 minutes.':'ري سيٽ لنڪ 30 منٽن ۾ ختم ٿي ويندو.',
+'Enter a valid email address.':'صحيح اي ميل پتو لکو.',
+'Password reset is temporarily unavailable.':'پاسورڊ ري سيٽ عارضي طور موجود ناهي.',
+'If an account exists for that email, a reset link will be sent.':'جيڪڏهن هن اي ميل سان اڪائونٽ هوندو ته ري سيٽ لنڪ موڪلي ويندي.',
+'This reset link is invalid or expired. Request another one.':'هي ري سيٽ لنڪ غلط يا ختم ٿي وئي آهي. نئين لنڪ گهرو.',
+'Use a password with at least 12 characters.':'گهٽ ۾ گهٽ 12 اکرن وارو پاسورڊ رکو.',
+'Your password has been changed. You can now log in.':'توهان جو پاسورڊ بدلجي ويو. هاڻي لاگ اِن ڪريو.',
+'Send reset link':'ري سيٽ لنڪ موڪليو',
+'Save new password':'نئون پاسورڊ محفوظ ڪريو',
+'Back to login':'لاگ اِن ڏانهن واپس',
+'Show password':'پاسورڊ ڏيکاريو',
+'Hide password':'پاسورڊ لڪايو',
+'Too many password reset attempts. Try again later.':'پاسورڊ ري سيٽ جون گهڻيون ڪوششون ٿيون. پوءِ ڪوشش ڪريو.'
+});
+
+Object.assign(sindhi,{
+'Choose a new password for your account. Reset links expire after 30 minutes.':'پنهنجي اڪائونٽ لاءِ نئون پاسورڊ چونڊيو. ري سيٽ لنڪ 30 منٽن ۾ ختم ٿينديون آهن.',
+});
+
+Object.assign(sindhi,{
+"Build for genuine connection for a lifetime":'زندگي ڀر لاءِ سچا لاڳاپا ٺاهڻ لاءِ'
+});

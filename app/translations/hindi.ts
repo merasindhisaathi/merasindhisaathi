@@ -25,3 +25,58 @@ Object.assign(hindi,{
 'Explore profiles':'रिश्ते देखें',
 'Create an account':'खाता बनाएँ'
 });
+
+Object.assign(hindi,{
+'Main navigation':'मुख्य नेविगेशन',
+'Mera Sindhi Saathi home':'मेरा सिंधी साथी — मुखपृष्ठ',
+'Made for thoughtful introductions':'सोच-समझकर परिचय के लिए बना',
+'A thoughtful beginning':'एक सोच-समझकर शुरुआत',
+'The Mera Sindhi Saathi logo showing two figures, flowing loops and floral motifs in maroon and gold.':'मैरून और सुनहरे रंगों में दो आकृतियों, बहती लहरदार रेखाओं और पुष्प आकृतियों वाला मेरा सिंधी साथी का लोगो।',
+'Thoughtful introductions':'सोच-समझकर परिचय',
+'Family guided':'परिवार के मार्गदर्शन में',
+'Privacy by choice':'आपकी पसंद की गोपनीयता',
+'A CLOSER LOOK':'एक नज़दीकी नज़र',
+'The meaning behind our logo':'हमारे लोगो के पीछे का विचार',
+'Our mark brings together two figures in ceremonial dress, framed by flowing ribbon-like loops and floral details in maroon and gold. These are the visible elements of the artwork; together they give the identity a celebratory, welcoming character.':'हमारे चिह्न में पारंपरिक परिधान पहने दो आकृतियाँ हैं, जिन्हें मैरून और सुनहरे रंग की बहती रिबन जैसी लहरों और पुष्प आकृतियों ने घेरा है। ये कलाकृति में दिखाई देने वाले तत्व हैं, जो मिलकर पहचान को उत्सवी और स्वागतपूर्ण रूप देते हैं।',
+'A visual reflection of the care and heritage at the heart of our community.':'हमारे समुदाय के केंद्र में मौजूद अपनापन और विरासत की एक दृश्य झलक।',
+'A CONSIDERED WAY TO BEGIN':'एक सोच-समझकर शुरुआत',
+'Your story, shared on your terms.':'आपकी कहानी, आपकी शर्तों पर।',
+'We believe a first introduction should feel clear, respectful and guided by the people involved.':'हम मानते हैं कि पहला परिचय स्पष्ट, सम्मानजनक और इसमें शामिल लोगों के मार्गदर्शन में होना चाहिए।',
+'Privacy comes first':'गोपनीयता सबसे पहले',
+'New profiles are private by default. You choose whether to request discovery by members.':'नई प्रोफ़ाइलें डिफ़ॉल्ट रूप से निजी रहती हैं। सदस्य खोज में दिखाने का अनुरोध करना आपकी पसंद है।',
+'Review before discovery':'खोज में आने से पहले समीक्षा',
+'Profiles selected for member discovery are reviewed before they appear in search.':'सदस्य खोज के लिए चुनी गई प्रोफ़ाइलों की खोज में दिखने से पहले समीक्षा होती है।',
+'Family can be part of it':'परिवार भी साथ जुड़ सकता है',
+'Create an account for yourself or help manage a profile with the person’s knowledge and permission.':'अपना खाता बनाएँ या संबंधित व्यक्ति की जानकारी और अनुमति से उनकी प्रोफ़ाइल सँभालने में मदद करें।',
+'A NEW CHAPTER, AT YOUR PACE':'नया अध्याय, आपकी गति से',
+'Preparing your next step…':'आपका अगला कदम तैयार हो रहा है…',
+'Loading your profiles…':'आपकी प्रोफ़ाइलें लोड हो रही हैं…'
+});
+
+Object.assign(hindi,{
+'Forgot password?':'पासवर्ड भूल गए?',
+'Enter your account email and we’ll send a reset link if an account exists.':'अपने खाते का ईमेल दें। खाता होने पर हम रीसेट लिंक भेजेंगे।',
+'Choose a new password':'नया पासवर्ड चुनें',
+'New password':'नया पासवर्ड',
+'Reset links expire after 30 minutes.':'रीसेट लिंक 30 मिनट में समाप्त हो जाता है।',
+'Enter a valid email address.':'मान्य ईमेल पता दर्ज करें।',
+'Password reset is temporarily unavailable.':'पासवर्ड रीसेट अभी उपलब्ध नहीं है।',
+'If an account exists for that email, a reset link will be sent.':'यदि इस ईमेल से खाता है, तो रीसेट लिंक भेजा जाएगा।',
+'This reset link is invalid or expired. Request another one.':'यह रीसेट लिंक अमान्य है या समाप्त हो गया है। नया लिंक माँगें।',
+'Use a password with at least 12 characters.':'कम से कम 12 अक्षरों वाला पासवर्ड रखें।',
+'Your password has been changed. You can now log in.':'आपका पासवर्ड बदल गया है। अब लॉग इन करें।',
+'Send reset link':'रीसेट लिंक भेजें',
+'Save new password':'नया पासवर्ड सहेजें',
+'Back to login':'लॉग इन पर लौटें',
+'Show password':'पासवर्ड दिखाएँ',
+'Hide password':'पासवर्ड छिपाएँ',
+'Too many password reset attempts. Try again later.':'पासवर्ड रीसेट के कई प्रयास हुए। बाद में फिर कोशिश करें।'
+});
+
+Object.assign(hindi,{
+'Choose a new password for your account. Reset links expire after 30 minutes.':'अपने खाते के लिए नया पासवर्ड चुनें। रीसेट लिंक 30 मिनट में समाप्त हो जाते हैं।',
+});
+
+Object.assign(hindi,{
+"Build for genuine connection for a lifetime":'जीवनभर के सच्चे रिश्ते बनाने के लिए'
+});

@@ -10,6 +10,8 @@ export interface UserRecord {
   role: "member" | "moderator" | "admin";
   status: "active" | "suspended" | "deleted";
   emailVerifiedAt?: Date;
+  passwordResetTokenHash?: string;
+  passwordResetExpiresAt?: Date;
 }
 export interface LimitBucketRecord { _id: string; count: number; expiresAt: Date; }
 export interface ProfileRecord {
@@ -40,6 +42,8 @@ const UserSchema = new Schema<UserRecord>({
   role: { type: String, enum: ["member", "moderator", "admin"], default: "member" },
   status: { type: String, enum: ["active", "suspended", "deleted"], default: "active" },
   emailVerifiedAt: Date,
+  passwordResetTokenHash: { type: String, select: false },
+  passwordResetExpiresAt: { type: Date, select: false },
 }, { timestamps: true });
 
 const ProfileSchema = new Schema<ProfileRecord>({

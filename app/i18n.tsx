@@ -2,8 +2,10 @@
 import { createContext,useCallback,useContext,useEffect,useMemo,useSyncExternalStore } from "react";
 import { hindi } from "./translations/hindi";
 import { sindhi } from "./translations/sindhi";
+import { generatedHindi } from "./translations/generated/hindi";
+import { generatedSindhi } from "./translations/generated/sindhi";
 export type Language="en"|"hi"|"sd";
-const dictionary:Record<Language,Record<string,string>>={en:{},hi:hindi,sd:sindhi};
+const dictionary:Record<Language,Record<string,string>>={en:{},hi:{...generatedHindi,...hindi},sd:{...generatedSindhi,...sindhi}};
 type ContextValue={language:Language;setLanguage:(language:Language)=>void;t:(text:string)=>string};
 const Context=createContext<ContextValue|null>(null);
 const languageEvent="mss-language-change";
