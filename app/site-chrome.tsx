@@ -6,12 +6,13 @@ import { Suspense, useState, type KeyboardEvent } from "react";
 import { useLanguage } from "./i18n";
 
 const links = [
+  ["/about", "About"],
   ["/how-it-works", "How it works"],
-  ["/search", "Find profiles"],
-  ["/contact", "Contact"],
   ["/guidelines", "Community guidelines"],
   ["/faq", "FAQ"],
-  ["/about", "About"],
+  ["/privacy", "Privacy"],
+  ["/terms", "Terms"],
+  ["/contact", "Contact"],
 ] as const;
 
 export function SiteHeader() {
@@ -78,10 +79,10 @@ export function SiteFooter() {
           <p>{t("Building genuine connections for a lifetime.")}</p>
         </div>
         <nav aria-label={t("Footer navigation")} className="footer-links">
-          <Link href="/about">{t("About")}</Link><Link href="/how-it-works">{t("How it works")}</Link><Link href="/faq">{t("FAQ")}</Link><Link href="/privacy">{t("Privacy")}</Link><Link href="/terms">{t("Terms")}</Link><Link href="/guidelines">{t("Community guidelines")}</Link><Link href="/contact">{t("Contact")}</Link>
+          {links.map(([href, label]) => <Link key={href} href={href}>{t(label)}</Link>)}
         </nav>
       </div>
-      <div className="footer-bottom"><div className="wrap"><span>© MERA SINDHI SAATHI</span><span>{t("Build for genuine connection for a lifetime")}</span></div></div>
+      <div className="footer-bottom"><div className="wrap"><span>© MERA SINDHI SAATHI 2027</span><span>{t("Build for genuine connection for a lifetime")}</span></div></div>
     </footer>
   );
 }

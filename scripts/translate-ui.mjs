@@ -17,9 +17,9 @@ async function readTsObject(relativePath, exportName) {
   const filename = path.join(appRoot, "translations", relativePath);
   const source = await readFile(filename, "utf8");
   const js = ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES2022 } }).outputText;
-  const module = { exports: {} };
-  vm.runInNewContext(js, { module, exports: module.exports, Object }, { filename });
-  const value = module.exports[exportName];
+  const translationModule = { exports: {} };
+  vm.runInNewContext(js, { module: translationModule, exports: translationModule.exports, Object }, { filename });
+  const value = translationModule.exports[exportName];
   if (!value || typeof value !== "object") throw new Error(`Could not load ${exportName} from ${relativePath}`);
   return value;
 }

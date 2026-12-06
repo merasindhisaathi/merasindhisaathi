@@ -4,7 +4,7 @@ Next.js App Router community matrimonial platform foundation. Current workspace 
 
 ## Local setup
 
-1. Use Node.js 20 or later and MongoDB.
+1. Use Node.js 26.14.0 (LTS, pinned in `.nvmrc`) and MongoDB. Enable Corepack to use the pinned Yarn version from `package.json`.
 2. Copy `.env.example` to `.env.local` and set `MONGODB_URI` and a random `SESSION_SECRET` of at least 32 characters.
 3. Run `yarn install` and `yarn dev`.
 4. Open `http://localhost:3000`.

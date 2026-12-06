@@ -35,5 +35,5 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
-  return <html lang="en" className="h-full antialiased"><body><LanguageProvider><SiteHeader />{children}<SiteFooter /></LanguageProvider></body></html>;
+  return <html lang="en" className="h-full antialiased"><body className="m-0 flex min-h-screen flex-col bg-background font-sans text-base leading-[1.55] text-foreground"><LanguageProvider><SiteHeader />{children}<SiteFooter /></LanguageProvider></body></html>;
 }
