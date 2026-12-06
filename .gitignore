@@ -1,5 +1,7 @@
 # Dependencies and package-manager caches
 node_modules/
+.npm/
+.turbo/
 .pnp.*
 .yarn/*
 !.yarn/patches
@@ -56,5 +58,3 @@ Desktop.ini
 *.tmp
 *.temp
 *.bak
-
-.env.local
