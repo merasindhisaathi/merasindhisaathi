@@ -10,7 +10,12 @@ function mongoUri() {
 }
 export async function connectDb() {
   if (cache.conn) return cache.conn;
-  if (!cache.promise) cache.promise = mongoose.connect(mongoUri(), { bufferCommands: false, maxPoolSize: 10 });
-  cache.conn = await cache.promise;
-  return cache.conn;
+  if (!cache.promise) cache.promise = mongoose.connect(mongoUri(), { bufferCommands: false, maxPoolSize: 10, serverSelectionTimeoutMS: 10_000, connectTimeoutMS: 10_000 });
+  try {
+    cache.conn = await cache.promise;
+    return cache.conn;
+  } catch (error) {
+    cache.promise = null;
+    throw error;
+  }
 }

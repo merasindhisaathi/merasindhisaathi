@@ -21,7 +21,8 @@ export async function POST(request: Request) {
   try {
     const input = inputSchema.parse(await request.json()); const dob = new Date(input.dateOfBirth);
     const now = new Date(); const age = now.getUTCFullYear() - dob.getUTCFullYear() - (now.getUTCMonth() < dob.getUTCMonth() || (now.getUTCMonth() === dob.getUTCMonth() && now.getUTCDate() < dob.getUTCDate()) ? 1 : 0);
-    if (age < 18) return NextResponse.json({ error: "Profile owners must be at least 18." }, { status: 400 });
+    const minimumAge = input.gender === "Groom" ? 21 : 18;
+    if (age < minimumAge) return NextResponse.json({ error: "Profile owner must be at least 18 for brides and 21 for grooms." }, { status: 400 });
     await connectDb();
     // A counter document with atomic increment avoids collisions during concurrent profile creation.
     const Counter = mongoose.models.Counter || mongoose.model("Counter", new mongoose.Schema({ _id: String, seq: { type: Number, default: 0 } }));

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Suspense, useState, type KeyboardEvent } from "react";
 import { useLanguage } from "./i18n";
+import { siteConfig } from "@/lib/site-config";
 
 const links = [
   ["/about", "About"],
@@ -76,13 +77,14 @@ export function SiteFooter() {
       <div className="wrap footer-main">
         <div className="footer-brand-block">
           <Link href="/" className="footer-wordmark">Mera Sindhi Saathi<span aria-hidden="true">✦</span></Link>
-          <p>{t("Building genuine connections for a lifetime.")}</p>
+          <p>{t("Build for genuine connection for a lifetime")}</p>
+          <div className="footer-contact"><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a>{siteConfig.phones.map(phone => <a key={phone} href={`tel:+91${phone}`}>+91 {phone}</a>)}<span>{t(siteConfig.address)}</span></div>
         </div>
         <nav aria-label={t("Footer navigation")} className="footer-links">
           {links.map(([href, label]) => <Link key={href} href={href}>{t(label)}</Link>)}
         </nav>
       </div>
-      <div className="footer-bottom"><div className="wrap"><span>© MERA SINDHI SAATHI 2027</span><span>{t("Build for genuine connection for a lifetime")}</span></div></div>
+      <div className="footer-bottom"><div className="wrap"><span>© MERA SINDHI SAATHI</span><span>{t("Build for genuine connection for a lifetime")}</span></div></div>
     </footer>
   );
 }

@@ -9,6 +9,9 @@ function secret() {
   if (!value || value.length < 32) throw new Error("SESSION_SECRET must contain at least 32 characters");
   return new TextEncoder().encode(value);
 }
+export function assertSessionSecretConfigured() {
+  secret();
+}
 export async function issueSession(userId: string) {
   const token = await new SignJWT({ sub: userId }).setProtectedHeader({ alg: "HS256" }).setIssuedAt().setExpirationTime("7d").sign(secret());
   const jar = await cookies();

@@ -1,4 +1,6 @@
-import {ContentPage} from "../content-pages";
-export default function Privacy(){return <ContentPage title="Privacy policy · Draft for legal review" lead="This implementation draft describes the current prototype. It is not legal advice and must be reviewed and completed by qualified counsel before production." sections={[{heading:"Information collected",text:"The current implementation stores account email addresses and password hashes. When a profile is submitted, it stores the fields entered, the account owner, consent timestamp, visibility choice and profile status."},{heading:"How information is used",text:"Account information supports sign-in. Profile information supports private management and, after moderation and with selected member visibility, profile discovery. Contact information is not collected by the current profile form."},{heading:"Choices and retention",text:"Profile visibility defaults to private. Account deletion, export, consent withdrawal, retention schedules and verified identity handling are not yet implemented and must be addressed before launch."},{heading:"Security and legal review",text:"Passwords are hashed and sessions use HTTP-only cookies. This draft does not claim compliance with the Digital Personal Data Protection Act, 2023 or any rules. Applicable commencement notifications, rules, notices, lawful basis, children’s data requirements and user rights need professional review."}]}/>}
+import { LegalDocument } from "../legal-document";
+import { privacySections } from "../legal-content";
 
-
+export default function Privacy() {
+  return <LegalDocument title="Privacy Policy" lead="How the service collects, uses, shares and protects personal data." sections={privacySections} />;
+}

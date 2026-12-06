@@ -3,13 +3,15 @@ import bcrypt from "bcryptjs";
 import { z } from "zod";
 import { connectDb } from "@/lib/db";
 import { User } from "@/lib/models";
-import { issueSession } from "@/lib/auth";
+import { assertSessionSecretConfigured, issueSession } from "@/lib/auth";
 import { enforceRateLimit } from "@/lib/rate-limit";
 import { escapeHtml, sendAppEmail } from "@/lib/email";
-const schema = z.object({ email: z.string().email().max(254), password: z.string().min(12).max(128), displayName: z.string().trim().min(2).max(100), accountFor: z.enum(["self", "son", "daughter", "relative"]), termsConsent: z.literal(true) });
+const schema = z.object({ email: z.string().email().max(254), password: z.string().min(12).max(128), displayName: z.string().trim().min(2).max(100), accountFor: z.enum(["self", "son", "daughter", "relative"]), termsConsent: z.literal(true), adultConfirmation: z.literal(true) });
 export async function POST(request: Request) {
   try {
-    const input = schema.parse(await request.json()); await connectDb();
+    const input = schema.parse(await request.json());
+    assertSessionSecretConfigured();
+    await connectDb();
     const email = input.email.toLowerCase().trim();
     if (!await enforceRateLimit(request, "register", 8, 900)) return NextResponse.json({ error: "Too many registration attempts. Try again later." }, { status: 429 });
     if (await User.exists({ email })) return NextResponse.json({ error: "An account with that email already exists." }, { status: 409 });
@@ -21,6 +23,8 @@ export async function POST(request: Request) {
   } catch (error) {
     if (error instanceof z.ZodError) return NextResponse.json({ error: "Enter a valid email and a password with at least 12 characters." }, { status: 400 });
     if (typeof error === "object" && error !== null && "code" in error && error.code === 11000) return NextResponse.json({ error: "An account with that email already exists." }, { status: 409 });
+    const configIssue = error instanceof Error && /^(MONGODB_URI|SESSION_SECRET)/.test(error.message) ? error.message : undefined;
+    console.error("Registration request failed.", { error: configIssue ?? (error instanceof Error ? error.name : "Unknown error") });
     return NextResponse.json({ error: "Registration is temporarily unavailable." }, { status: 503 });
   }
 }
